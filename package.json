@@ -12,7 +12,11 @@
   "author": "Ani Betts <anais@anaisbetts.org>",
   "license": "MIT",
   "dependencies": {
+    "@iachilles/memento": "^0.4.2",
     "@modelcontextprotocol/sdk": "^1.0.1",
+    "@sylweriusz/mcp-neo4j-memory-server": "^3.2.0",
+    "chromadb": "^3.0.10",
+    "memore": "^0.9.3",
     "rimraf": "^6.0.1",
     "spawn-rx": "^4.0.0"
   },
